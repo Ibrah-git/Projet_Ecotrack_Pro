@@ -40,3 +40,5 @@ class Reading(Base):
 
     ## Relation : une lecture appartient à un seul capteur
     sensor = relationship("Sensor", back_populates="readings")
+
+print("✅ Modèles de données définis avec succès !")
