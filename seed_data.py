@@ -32,6 +32,7 @@ def seed():
         sensors.extend([S1, S2]) # cela veut dire : sensors.append(S1) + sensors.append(S2)
 
         session.add_all([S1,S2])
+        session.flush() # pour récupérer les IDs des capteurs avant de créer les relevés
 
 
     ## 4. Generation des relevés de (1 an de données par capteur)
