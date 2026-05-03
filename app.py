@@ -16,10 +16,13 @@ from analyse import (
 )
 
 st.set_page_config(
-    page_title="EcoTrack Pro",
+    page_title="EcoTrack Pro · Cockpit Énergie",
     page_icon="🌿",
     layout="wide",
+    initial_sidebar_state="expanded",
 )
+
+st.markdown("<title>EcoTrack Pro · Cockpit Énergie</title>", unsafe_allow_html=True)
 
 st.markdown(
     """
