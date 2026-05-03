@@ -52,19 +52,26 @@
 
 ## Installation
 
-1. Créer un environnement virtuel :
+1. Cloner le dépôt :
+
+```bash
+git clone https://github.com/Ibrah-git/Projet_Ecotrack_Pro.git
+cd Projet_Ecotrack_Pro
+```
+
+2. Créer un environnement virtuel :
 
 ```bash
 python -m venv venv
 ```
 
-2. Activer l'environnement :
+3. Activer l'environnement :
 
 ```bash
 venv\Scripts\Activate.ps1  # Windows PowerShell
 ```
 
-3. Installer les dépendances :
+4. Installer les dépendances :
 
 ```bash
 pip install -r requirements.txt
@@ -130,4 +137,4 @@ streamlit run app.py
 
 ## Auteur
 
-Projet réalisé dans le cadre de la supervision énergétique.
+Projet scolaire réalisé dans le cadre de la supervision énergétique.
